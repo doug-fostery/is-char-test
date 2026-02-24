@@ -1,0 +1,16 @@
+{
+  "name": "is-char-test",
+  "version": "1.0.0",
+  "description": "Test suite for is-char npm package",
+  "type": "module",
+  "main": "test.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["is-char", "test", "character"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "is-char": "^1.1.5"
+  }
+}
